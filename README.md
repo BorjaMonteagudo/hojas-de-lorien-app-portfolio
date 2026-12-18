@@ -21,6 +21,24 @@ It replaces paper lists and WhatsApp groups: readers sign up from their phone, a
 - Manage categories and publish news.
 - See statistics: most popular and best rated books, attendance, most loyal readers and average occupancy.
 
+## Screenshots
+
+**Android app (reader)**
+
+<p>
+  <img src="docs/images/eventos.png" width="220" alt="Events list">
+  <img src="docs/images/detalle.png" width="220" alt="Event detail">
+  <img src="docs/images/reservas_proximas.png" width="220" alt="My bookings">
+</p>
+
+**Desktop app (bookseller)**
+
+![Events management](docs/images/escritorio_eventos.png)
+
+![Statistics](docs/images/escritorio_estatisticas.png)
+
+The people shown in the screenshots are fictional demo data.
+
 ## Tech stack
 
 | Part | Technologies |
@@ -30,6 +48,8 @@ It replaces paper lists and WhatsApp groups: readers sign up from their phone, a
 | Data | PostgreSQL (hosted on Supabase) |
 | External services | Google Books API (book search), Brevo HTTP API (password recovery emails) |
 | Deployment | Docker image deployed on Render |
+
+![Architecture](docs/images/arquitectura.png)
 
 The two apps talk only to the REST API. The client never calls Google Books or the database directly, so no keys are shipped inside the apps.
 The API has two roles: `LECTOR` (reader) and `LIBRERA` (bookseller). Each app only lets in its own role.
