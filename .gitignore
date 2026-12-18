@@ -1,0 +1,39 @@
+# --- Secretos y configuracion local (NUNCA subir) ---
+.env
+.env.*
+!.env.example
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+secrets/
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+.eclipse/
+.settings/
+.classpath
+.project
+
+# --- Compilacion y cache ---
+build/
+target/
+out/
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs y temporales ---
+*.log
+*.tmp
+hs_err_pid*

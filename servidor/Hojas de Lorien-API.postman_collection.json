@@ -1,0 +1,2704 @@
+{
+  "info": {
+    "_postman_id": "37a90c1e-5414-43b7-9ffc-522be94012e1",
+    "name": "Hojas de Lorien-API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58929435",
+    "_collection_link": "https://go.postman.co/collection/58929435-37a90c1e-5414-43b7-9ffc-522be94012e1?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Inscripcion",
+      "item": [
+        {
+          "name": "Inscribirse sin token",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/eventos/5/inscripcion",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "5",
+                "inscripcion"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Inscribirse como librera",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0858}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/eventos/5/inscripcion",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "5",
+                "inscripcion"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Inscribirse (aldara) como lector",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0ek4}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/eventos/23/inscripcion",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "23",
+                "inscripcion"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cancelar inscricion Aldara",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_1ar6}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/eventos/23/inscripcion",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "23",
+                "inscripcion"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Inscribirse(Iria) Confirmada",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_1059}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/eventos/5/inscripcion",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "5",
+                "inscripcion"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Inscribirse(Iria) Evento completo",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_1059}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/eventos/23/inscripcion",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "23",
+                "inscripcion"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Inscribirse en evento online",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_1059}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/eventos/3/inscripcion",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "3",
+                "inscripcion"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Inscribirse en evento inexistente",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_1059}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/eventos/99/inscripcion",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "99",
+                "inscripcion"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear evento de proba",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"Devuelve 201\", function () {\r\n    pm.response.to.have.status(201);\r\n});\r\n\r\npm.test(\"Lleva el libro y el aforo\", function () {\r\n    const evento = pm.response.json();\r\n    pm.expect(evento.libro).to.not.be.null;\r\n    pm.expect(evento.aforo).to.eql(10);\r\n});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0858}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"categoriaId\": 3,\r\n    \"titulo\": \"Evento de prueba aforo 1\",\r\n    \"descripcion\": \"Para probar la lista de espera.\",\r\n    \"fechaHoraInicio\": \"2026-12-10T18:00:00\",\r\n    \"fechaHoraFin\": \"2026-12-10T20:00:00\",\r\n    \"modalidad\": \"PRESENCIAL\",\r\n    \"aforo\": 1,\r\n    \"precio\": 10\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/eventos",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Mis reservas(Aldara)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0ek4}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"titulo\": \"Evento de prueba club\",\r\n  \"descripcion\": \"Creado desde Postman.\",\r\n  \"categoriaId\": {{idCategoriaConEventos}},\r\n  \"libroId\": {{idLibro}},\r\n  \"fechaHoraInicio\": \"2027-03-15T18:30:00\",\r\n  \"fechaHoraFin\": \"2027-03-15T20:00:00\",\r\n  \"modalidad\": \"ONLINE\",\r\n  \"aforo\": 10,\r\n  \"precio\": 5.00,\r\n  \"urlExterna\": \"\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/inscripciones/mias",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "inscripciones",
+                "mias"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Gestion librera",
+      "item": [
+        {
+          "name": "Eventos para gestion de la librera",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_14pv}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/eventos/gestion",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "gestion"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eventos para gestion de la lector (ERROR)",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_10xi}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/eventos/gestion",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "gestion"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Peticion inscripciones evento",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0u74}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/eventos/23/inscripciones",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "23",
+                "inscripciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Cambio asistencia y pago",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0u74}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/eventos/23/inscripciones",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "23",
+                "inscripciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar evento",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0u74}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url}}/api/eventos/23/inscripciones",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "23",
+                "inscripciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Modificar evento",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0u74}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"categoriaId\": 3,\r\n    \"titulo\": \"Evento de prueba aforo 1\",\r\n    \"descripcion\": \"Para probar la lista de espera.\",\r\n    \"fechaHoraInicio\": \"2026-12-10T18:00:00\",\r\n    \"fechaHoraFin\": \"2026-12-10T20:00:00\",\r\n    \"modalidad\": \"PRESENCIAL\",\r\n    \"aforo\": 2,\r\n    \"precio\": 10\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url}}/api/eventos/23",
+              "host": [
+                "{{url}}"
+              ],
+              "path": [
+                "api",
+                "eventos",
+                "23"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Google pruebas",
+      "item": [
+        {
+          "name": "Buscar",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0j6m}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url8080}}/api/libros/buscar?q=",
+              "host": [
+                "{{url8080}}"
+              ],
+              "path": [
+                "api",
+                "libros",
+                "buscar"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": ""
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Guardar libro google",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0j6m}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"googleBooksId\": \"xi2URRig7jYC\",\r\n    \"isbn\": \"9788445077948\",\r\n    \"titulo\": \"El Hobbit (edición revisada)\",\r\n    \"autor\": \"J. R. R. Tolkien\",\r\n    \"portadaUrl\": \"https://books.google.com/books/content?id=…\",\r\n    \"sinopsis\": \"La puerta de entrada…\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url8080}}/api/libros",
+              "host": [
+                "{{url8080}}"
+              ],
+              "path": [
+                "api",
+                "libros"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "New Request",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Valoraciones",
+      "item": [
+        {
+          "name": "New Request",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Novedades",
+      "item": [
+        {
+          "name": "Obtener todas las novedades",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url8080}}/api/novedades",
+              "host": [
+                "{{url8080}}"
+              ],
+              "path": [
+                "api",
+                "novedades"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Buscar novedad por id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url8080}}/api/novedades/1",
+              "host": [
+                "{{url8080}}"
+              ],
+              "path": [
+                "api",
+                "novedades",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear novedad",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_17gq}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"titulo\": \"Proba\", \"texto\": \"Texto de proba\", \"url\": \"https://youtube.com/@lorien\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url8080}}/api/novedades",
+              "host": [
+                "{{url8080}}"
+              ],
+              "path": [
+                "api",
+                "novedades"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Borrar novedad",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_17gq}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{url8080}}/api/novedades/2",
+              "host": [
+                "{{url8080}}"
+              ],
+              "path": [
+                "api",
+                "novedades",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Modificar novedad",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_17gq}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"titulo\": \"Modificado\", \"texto\": \"Texto de proba\", \"url\": \"https://youtube.com/@lorien\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url8080}}/api/novedades/1",
+              "host": [
+                "{{url8080}}"
+              ],
+              "path": [
+                "api",
+                "novedades",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Crear novedad sin url",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_17gq}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"titulo\": \"Proba\", \"texto\": \"Texto de proba\", \"url\": \"\"}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url8080}}/api/novedades",
+              "host": [
+                "{{url8080}}"
+              ],
+              "path": [
+                "api",
+                "novedades"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Estadisticas",
+      "item": [
+        {
+          "name": "Obtener estadisticas",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_0pc8}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{url8080}}/api/estadisticas",
+              "host": [
+                "{{url8080}}"
+              ],
+              "path": [
+                "api",
+                "estadisticas"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Perfil",
+      "item": [
+        {
+          "name": "New Request",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": ""
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Recuperacion contraseña",
+      "item": [
+        {
+          "name": "Registro usaruio",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"nombre\": \"Borja\",\r\n  \"apellidos\": \"Proba\",\r\n  \"email\": \"bor****prueba@lorien.gal\",\r\n  \"telefono\": null,\r\n  \"contrasena\": \"***\",\r\n  \"mayorDe14\": true,\r\n  \"aceptarPrivacidad\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url8080}}/api/auth/registro",
+              "host": [
+                "{{url8080}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "registro"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "solicita codigo",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_16wv}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"email\": \"prueba@lorien.gal\",\r\n  \"codigo\":\"000000\",\r\n  \"contrasenaNueva\":\"***\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{url8080}}/api/auth/recuperacion/cambiar",
+              "host": [
+                "{{url8080}}"
+              ],
+              "path": [
+                "api",
+                "auth",
+                "recuperacion",
+                "cambiar"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Listar categorías",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Estado 200\", ()=>pm.response.to.have.status(200));\r\n// Guarda el nombre de la primera categoría de la lista para la prueba del PUT con nombre repetido\r\npm.collectionVariables.set(\"nombreOtraCategoria\", pm.response.json()[0].nombre);\r\n// Guarda la primera categoría de tipo TALLER de la lista\r\npm.collectionVariables.set(\"idCategoriaTaller\", pm.response.json().find(c => c.tipo === \"TALLER\").id);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/categorias",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Listar Libros Prototipo 1",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Estado 200\", ()=>pm.response.to.have.status(200));\r\n// Guarda el nombre de la primera categoría de la lista para la prueba del PUT con nombre repetido\r\npm.collectionVariables.set(\"nombreOtraCategoria\", pm.response.json()[0].nombre);\r\n// Guarda la primera categoría de tipo TALLER de la lista\r\npm.collectionVariables.set(\"idCategoriaTaller\", pm.response.json().find(c => c.tipo === \"TALLER\").id);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/libros",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "libros"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lista proximos eventos",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Estado 200\", ()=>pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/eventos",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Detalle evento",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Estado 200\", ()=>pm.response.to.have.status(200));\r\n// Guarda la categoría de este evento: es una categoría que tiene eventos (para la prueba de cambiar el tipo)\r\nconst categoriaDelEvento = pm.response.json().categoria;\r\npm.collectionVariables.set(\"idCategoriaConEventos\", categoriaDelEvento.id);\r\npm.collectionVariables.set(\"nombreCategoriaConEventos\", categoriaDelEvento.nombre);\r\n// Guarda el libro de este evento (club) para crear eventos de club en las pruebas\r\npm.collectionVariables.set(\"idLibro\", pm.response.json().libro.id);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/eventos/1",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Detalle de evento cancelado",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Estado 200\", ()=>pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/eventos/6",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos",
+            "6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Evento no existente",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Estado 404\", ()=>pm.response.to.have.status(404));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/eventos/99",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos",
+            "99"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Registro con datos no válidos",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "   pm.test(\"Estado 400\", () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Aldara\",\r\n  \"apellidos\": \"López\",\r\n  \"email\": \"aldara@\",\r\n  \"telefono\": \"600 123 456\",\r\n  \"contrasena\": \"123\",\r\n  \"mayorDe14\": false,\r\n  \"aceptarPrivacidad\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/auth/registro",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "auth",
+            "registro"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Registro correo repetido",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "   pm.test(\"Estado 409\", () => pm.response.to.have.status(409));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Aldara\",\r\n  \"apellidos\": \"López\",\r\n  \"email\": \"Aldara@lorien.gal\",\r\n  \"telefono\": \"600 123 456\",\r\n  \"contrasena\": \"***\",\r\n  \"mayorDe14\": true,\r\n  \"aceptarPrivacidad\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/auth/registro",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "auth",
+            "registro"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login de la librera",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "   pm.test(\"Estado 200\", () => pm.response.to.have.status(200));\r\n      pm.collectionVariables.set(\"tokenLibrera\", pm.response.json().token);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "   {\r\n     \"email\": \"Maruxa@lorien.gal\",\r\n     \"contrasena\": \"***\"\r\n   }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/auth/login",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login lector",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "   pm.test(\"Estado 200\", () => pm.response.to.have.status(200));\r\n        pm.collectionVariables.set(\"tokenLectora\", pm.response.json().token);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "   {\r\n     \"email\": \"aldara@lorien.gal\",\r\n     \"contrasena\": \"***\"\r\n   }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/auth/login",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Login contraseña incorrecta",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Estado 401\", () => pm.response.to.have.status(401));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "   {\r\n     \"email\": \"aldara@lorien.gal\",\r\n     \"contrasena\": \"noesesta\"\r\n   }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/auth/login",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Mis datos sin token",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Estado 401\", () => pm.response.to.have.status(401));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Aldara\",\r\n  \"apellidos\": \"López\",\r\n  \"email\": \"Aldara@lorien.gal\",\r\n  \"telefono\": \"600 123 456\",\r\n  \"contrasena\": \"***\",\r\n  \"mayorDe14\": true,\r\n  \"aceptarPrivacidad\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/auth/yo",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "auth",
+            "yo"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Mis datos (lector)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Estado 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLectora}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Aldara\",\r\n  \"apellidos\": \"López\",\r\n  \"email\": \"Aldara@lorien.gal\",\r\n  \"telefono\": \"600 123 456\",\r\n  \"contrasena\": \"***\",\r\n  \"mayorDe14\": true,\r\n  \"aceptarPrivacidad\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/auth/yo",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "auth",
+            "yo"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear Categoria sin token",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 401\", function () {\r\n    pm.response.to.have.status(401);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Categoría sin token\",\r\n  \"tipo\": \"CLUB\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear Categoria",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 201\", function () {\r\n    pm.response.to.have.status(201);\r\n});\r\n\r\n// Guarda el id y el nombre (en minúsculas) de la categoría creada para las peticiones siguientes\r\nconst categoria = pm.response.json();\r\npm.collectionVariables.set(\"idCategoria\", categoria.id);\r\npm.collectionVariables.set(\"nombreRepetido\", categoria.nombre.toLowerCase());"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Taller de prueba {{$timestamp}}\",\r\n  \"tipo\": \"TALLER\",\r\n  \"imagen\": \"crochet\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear Categoria con nombre repetido",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 409\", function () {\r\n    pm.response.to.have.status(409);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"  {{nombreRepetido}}  \",\r\n  \"tipo\": \"CLUB\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Token manipulado",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{json_web_token_0bh9}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "   {\r\n     \"email\": \"Maruxa@lorien.gal\",\r\n     \"contrasena\": \"***\"\r\n   }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/auth/login",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear taller sin imagen",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 400\", function () {\r\n    pm.response.to.have.status(400);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Taller sin imagen\",\r\n  \"tipo\": \"TALLER\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear categoria con datos no validos",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 400\", function () {\r\n    pm.response.to.have.status(400);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear categoria con tipo inexistente",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 400\", function () {\r\n    pm.response.to.have.status(400);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Categoría rara\",\r\n  \"tipo\": \"OTRO\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Registro lector",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "   pm.test(\"Estado 409\", () => pm.response.to.have.status(409));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Aldara\",\r\n  \"apellidos\": \"López\",\r\n  \"email\": \"Aldara@lorien.gal\",\r\n  \"telefono\": \"600 123 456\",\r\n  \"contrasena\": \"***\",\r\n  \"mayorDe14\": true,\r\n  \"aceptarPrivacidad\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/auth/registro",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "auth",
+            "registro"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear evento presencial de club",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 201\", function () {\r\n    pm.response.to.have.status(201);\r\n});\r\n\r\npm.test(\"Lleva el libro y el aforo\", function () {\r\n    const evento = pm.response.json();\r\n    pm.expect(evento.libro).to.not.be.null;\r\n    pm.expect(evento.aforo).to.eql(10);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"Evento de prueba club\",\r\n  \"descripcion\": \"Creado desde Postman.\",\r\n  \"categoriaId\": {{idCategoriaConEventos}},\r\n  \"libroId\": {{idLibro}},\r\n  \"fechaHoraInicio\": \"2027-03-15T18:30:00\",\r\n  \"fechaHoraFin\": \"2027-03-15T20:00:00\",\r\n  \"modalidad\": \"PRESENCIAL\",\r\n  \"aforo\": 10,\r\n  \"precio\": 5.00\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/eventos",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear evento con libro inexistente",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 400\", function () {\r\n    pm.response.to.have.status(404);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"Evento de prueba club\",\r\n  \"descripcion\": \"Creado desde Postman.\",\r\n  \"categoriaId\": {{idCategoriaConEventos}},\r\n\"libroId\": 99999,\r\n  \"fechaHoraInicio\": \"2027-03-15T18:30:00\",\r\n  \"fechaHoraFin\": \"2027-03-15T20:00:00\",\r\n  \"modalidad\": \"PRESENCIAL\",\r\n  \"aforo\": 10,\r\n  \"precio\": 5.00\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/eventos",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear evento con categoria inexistente",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 404\", function () {\r\n    pm.response.to.have.status(404);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"Evento de prueba club\",\r\n  \"descripcion\": \"Creado desde Postman.\",\r\n  \"categoriaId\": 99999,\r\n  \"libroId\": {{idLibro}},\r\n  \"fechaHoraInicio\": \"2027-03-15T18:30:00\",\r\n  \"fechaHoraFin\": \"2027-03-15T20:00:00\",\r\n  \"modalidad\": \"PRESENCIAL\",\r\n  \"aforo\": 10,\r\n  \"precio\": 5.00\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/eventos",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear club sin libro",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 400\", function () {\r\n    pm.response.to.have.status(400);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"Evento de prueba club\",\r\n  \"descripcion\": \"Creado desde Postman.\",\r\n  \"categoriaId\": {{idCategoriaConEventos}},\r\n\r\n  \"fechaHoraInicio\": \"2027-03-15T18:30:00\",\r\n  \"fechaHoraFin\": \"2027-03-15T20:00:00\",\r\n  \"modalidad\": \"PRESENCIAL\",\r\n  \"aforo\": 10,\r\n  \"precio\": 5.00\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/eventos",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear evento presencial sin aforo",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 400\", function () {\r\n    pm.response.to.have.status(400);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"Evento de prueba club\",\r\n  \"descripcion\": \"Creado desde Postman.\",\r\n  \"categoriaId\": {{idCategoriaConEventos}},\r\n  \"libroId\": {{idLibro}},\r\n  \"fechaHoraInicio\": \"2027-03-15T18:30:00\",\r\n  \"fechaHoraFin\": \"2027-03-15T20:00:00\",\r\n  \"modalidad\": \"PRESENCIAL\",\r\n  \"precio\": 5.00\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/eventos",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear evento con fin antes de inicio",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 400\", function () {\r\n    pm.response.to.have.status(400);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"Evento de prueba club\",\r\n  \"descripcion\": \"Creado desde Postman.\",\r\n  \"categoriaId\": {{idCategoriaConEventos}},\r\n  \"libroId\": {{idLibro}},\r\n  \"fechaHoraInicio\": \"2027-03-15T18:30:00\",\r\n  \"fechaHoraFin\": \"2027-03-15T17:00:00\",\r\n  \"modalidad\": \"PRESENCIAL\",\r\n  \"aforo\": 10,\r\n  \"precio\": 5.00\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/eventos",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear evento con fecha pasada",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 400\", function () {\r\n    pm.response.to.have.status(400);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"Evento de prueba club\",\r\n  \"descripcion\": \"Creado desde Postman.\",\r\n  \"categoriaId\": {{idCategoriaConEventos}},\r\n  \"libroId\": {{idLibro}},\r\n  \"fechaHoraInicio\": \"2020-03-15T18:30:00\",\r\n  \"fechaHoraFin\": \"2020-03-15T20:00:00\",\r\n  \"modalidad\": \"PRESENCIAL\",\r\n  \"aforo\": 10,\r\n  \"precio\": 5.00\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/eventos",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear evento online de taller",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 201\", function () {\r\n    pm.response.to.have.status(201);\r\n});\r\n\r\npm.test(\"Ignora aforo y precio, y limpia el enlace\", function () {\r\n    const evento = pm.response.json();\r\n    pm.expect(evento.aforo).to.be.null;\r\n    pm.expect(evento.precio).to.be.null;\r\n    pm.expect(evento.urlExterna).to.eql(\"https://www.patreon.com/lorien\");\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"Evento de prueba online\",\r\n  \"categoriaId\": {{idCategoriaTaller}},\r\n  \"fechaHoraInicio\": \"2027-03-20T19:00:00\",\r\n  \"fechaHoraFin\": \"2027-03-20T20:00:00\",\r\n  \"modalidad\": \"ONLINE\",\r\n  \"urlExterna\": \"  https://www.patreon.com/lorien  \",\r\n  \"aforo\": 20,\r\n  \"precio\": 3.00\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/eventos",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear evento online sin enlace",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 400\", function () {\r\n    pm.response.to.have.status(400);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"titulo\": \"Evento de prueba club\",\r\n  \"descripcion\": \"Creado desde Postman.\",\r\n  \"categoriaId\": {{idCategoriaConEventos}},\r\n  \"libroId\": {{idLibro}},\r\n  \"fechaHoraInicio\": \"2027-03-15T18:30:00\",\r\n  \"fechaHoraFin\": \"2027-03-15T20:00:00\",\r\n  \"modalidad\": \"ONLINE\",\r\n  \"aforo\": 10,\r\n  \"precio\": 5.00,\r\n  \"urlExterna\": \"\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/eventos",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "eventos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Modificar categoria",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 200\", function () {\r\n    pm.response.to.have.status(200);\r\n});\r\n"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"{{nombreRepetido}}\",\r\n  \"tipo\": \"TALLER\",\r\n  \"imagen\": \"bordado\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias/{{idCategoria}}",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias",
+            "{{idCategoria}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Modificar categoria con nombre de otra",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 409\", function () {\r\n    pm.response.to.have.status(409);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"{{nombreOtraCategoria}}\",\r\n  \"tipo\": \"TALLER\",\r\n  \"imagen\": \"bordado\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias/{{idCategoria}}",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias",
+            "{{idCategoria}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Modificar a taller sin imagen",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 400\", function () {\r\n    pm.response.to.have.status(400);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"{{nombreRepetido}}\",\r\n  \"tipo\": \"TALLER\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias/{{idCategoria}}",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias",
+            "{{idCategoria}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Modificar categoria no existente",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 404\", function () {\r\n    pm.response.to.have.status(404);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Categoría fantasma\",\r\n  \"tipo\": \"CLUB\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias/99999",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias",
+            "99999"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Cambiar tipo categoria con eventos",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 409\", function () {\r\n    pm.response.to.have.status(409);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"{{nombreCategoriaConEventos}}\",\r\n  \"tipo\": \"TALLER\",\r\n  \"imagen\": \"bordado\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias/{{idCategoriaConEventos}}",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias",
+            "{{idCategoriaConEventos}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Eliminar categoria con eventos",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 409\", function () {\r\n    pm.response.to.have.status(409);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/categorias/{{idCategoriaConEventos}}",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias",
+            "{{idCategoriaConEventos}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Eliminar categoria inexistente",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 404\", function () {\r\n    pm.response.to.have.status(404);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/categorias/99999",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias",
+            "99999"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Eliminar categoria",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 204\", function () {\r\n    pm.response.to.have.status(204);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"{{nombreCategoriaConEventos}}\",\r\n  \"tipo\": \"TALLER\",\r\n  \"imagen\": \"bordado\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias/{{idCategoria}}",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias",
+            "{{idCategoria}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Comprobacion eliminado categoria",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Devuelve 404\", function () {\r\n    pm.response.to.have.status(404);\r\n});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{tokenLibrera}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"{{nombreCategoriaConEventos}}\",\r\n  \"tipo\": \"TALLER\",\r\n  \"imagen\": \"bordado\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/categorias/{{idCategoria}}",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "categorias",
+            "{{idCategoria}}"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "url",
+      "value": ""
+    },
+    {
+      "key": "tokenLectora",
+      "secret": true
+    },
+    {
+      "key": "tokenLibrera",
+      "secret": true
+    },
+    {
+      "key": "idCategoria",
+      "value": ""
+    },
+    {
+      "key": "nombreRepetido",
+      "value": ""
+    },
+    {
+      "key": "json_web_token_0bh9",
+      "secret": true
+    },
+    {
+      "key": "nombreOtraCategoria",
+      "value": ""
+    },
+    {
+      "key": "idCategoriaConEventos",
+      "value": ""
+    },
+    {
+      "key": "nombreCategoriaConEventos",
+      "value": ""
+    },
+    {
+      "key": "idLibro",
+      "value": ""
+    },
+    {
+      "key": "idCategoriaTaller",
+      "value": ""
+    },
+    {
+      "key": "json_web_token_0858",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_1059",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0ek4",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_1ar6",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_14pv",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_10xi",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0u74",
+      "secret": true
+    },
+    {
+      "key": "url8080",
+      "value": ""
+    },
+    {
+      "key": "json_web_token_0j6m",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_17gq",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_0pc8",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_16wv",
+      "secret": true
+    }
+  ]
+}

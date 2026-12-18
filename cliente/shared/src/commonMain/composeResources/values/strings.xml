@@ -1,0 +1,576 @@
+<resources>
+    <!-- Pantalla de eventos -->
+    <string name="erro_cargar_eventos">Non se puideron cargar os eventos. Comproba a conexión e téntao de novo.</string>
+    <string name="tentar_de_novo">Tentar de novo</string>
+    <string name="modalidad_presencial">Presencial</string>
+    <string name="modalidad_en_linea">En liña</string>
+
+    <!-- Cabecera de la pantalla de eventos -->
+    <string name="eventos_etiqueta">Clubs e obradoiros</string>
+    <string name="eventos_titulo">Atopa o teu próximo encontro</string>
+    <string name="eventos_subtitulo">Lecturas compartidas, oficios e boas conversas.</string>
+
+    <!-- Detalle do evento -->
+    <string name="detalle_titulo">Detalle do evento</string>
+    <string name="detalle_volver">Volver</string>
+    <string name="detalle_sobre_libro">Sobre o libro</string>
+    <string name="detalle_lugar">Na librería</string>
+    <string name="detalle_direccion">Rúa Edelmiro Trillo, 12</string>
+    <string name="detalle_prezo">Prezo</string>
+    <string name="detalle_prezo_valor">%1$s € · Pago presencial</string>
+    <string name="detalle_gratuito">Gratuíto</string>
+    <string name="detalle_sobre_evento">Sobre o evento</string>
+    <string name="detalle_en_linea">En liña</string>
+    <string name="tipo_club">Club de lectura</string>
+    <string name="tipo_taller">Obradoiro</string>
+    <string name="erro_cargar_evento">Non se puido cargar o evento. Comproba a conexión e téntao de novo.</string>
+    <string name="detalle_acceder_evento">Acceder ao evento</string>
+
+    <!-- Filtros -->
+    <string name="filtro_todos">Todos</string>
+    <string name="filtro_clubs">Clubs de lectura</string>
+    <string name="filtro_obradoiros">Obradoiros</string>
+    <string name="eventos_sen_resultados">Non hai eventos con estes filtros.</string>
+
+    <!-- Marca -->
+    <string name="marca_nombre">Hojas de Lórien</string>
+    <string name="marca_lugar">Librería · Vilagarcía</string>
+
+    <!-- Navegación -->
+    <string name="nav_eventos">Eventos</string>
+    <string name="nav_reservas">As miñas reservas</string>
+    <string name="nav_novidades">Novidades</string>
+    <string name="nav_perfil">Perfil</string>
+    <string name="nav_categorias">Categorías</string>
+    <string name="nav_estatisticas">Estatísticas</string>
+    <string name="nav_espazo_libreira">Espazo da libreira</string>
+
+    <!-- Login -->
+    <string name="login_etiqueta">A túa librería</string>
+    <string name="login_titulo">Que alegría verte de novo</string>
+    <string name="login_subtitulo">Accede á túa conta para continuar.</string>
+    <string name="campo_correo">Correo electrónico</string>
+    <string name="campo_correo_exemplo">nome@correo.gal</string>
+    <string name="campo_contrasinal">Contrasinal</string>
+    <string name="mostrar_contrasinal">Mostrar contrasinal</string>
+    <string name="login_entrar">Iniciar sesión</string>
+    <string name="login_ou">ou</string>
+    <string name="login_invitado">Continuar como invitado</string>
+    <string name="login_sen_conta">Aínda non tes conta?</string>
+    <string name="login_crear_conta">Crear conta</string>
+    <string name="erro_login">Correo ou contrasinal incorrectos. Revisa os datos e téntao de novo.</string>
+    <string name="erro_campos_baleiros">Escribe o correo e o contrasinal.</string>
+    <string name="erro_so_librera">Este acceso é só para a conta da librería.</string>
+    <string name="erro_so_lectoras">Esta app é para as persoas lectoras. A librería entra desde a aplicación de escritorio.</string>
+    <string name="erro_conexion">Non se puido conectar co servidor. Comproba a conexión e téntao de novo.</string>
+
+    <!-- Rexistro -->
+    <string name="rexistro_titulo">Crea a túa conta</string>
+    <string name="rexistro_subtitulo">Un lugar para gardar lecturas e encontros.</string>
+    <string name="campo_nome">Nome</string>
+    <string name="campo_nome_exemplo">O teu nome</string>
+    <string name="campo_apelidos">Apelidos</string>
+    <string name="campo_apelidos_exemplo">Os teus apelidos</string>
+    <string name="campo_telefono">Teléfono (opcional)</string>
+    <string name="campo_telefono_exemplo">+34 600 000 000</string>
+    <string name="campo_contrasinal_exemplo">Mínimo 8 caracteres</string>
+    <string name="campo_repetir_contrasinal">Repetir contrasinal</string>
+    <string name="campo_repetir_exemplo">Repite o contrasinal</string>
+    <string name="rexistro_maior_14">Teño 14 anos ou máis</string>
+    <string name="rexistro_privacidade">Acepto a política de privacidade</string>
+    <string name="erro_rexistro_campos">Completa o nome, os apelidos e o correo.</string>
+    <string name="erro_contrasinal_curto">O contrasinal ten que ter polo menos 8 caracteres.</string>
+    <string name="erro_contrasinais_distintos">Os contrasinais non coinciden.</string>
+    <string name="erro_casillas">Tes que ter 14 anos ou máis e aceptar a política de privacidade.</string>
+    <string name="erro_correo_existe">Xa hai unha conta con ese correo.</string>
+    <string name="erro_rexistro_datos">Revisa os datos: algún campo non ten un formato válido.</string>
+
+    <!-- Perfil -->
+    <string name="perfil_etiqueta">O teu espazo</string>
+    <string name="perfil_ola">Ola!</string>
+    <string name="perfil_ola_nome">Ola, %1$s!</string>
+    <string name="perfil_invitado_texto">Inicia sesión para gardar as túas reservas e lecturas.</string>
+    <string name="perfil_pechar_sesion">Pechar sesión</string>
+    <string name="erro_perfil_obrigatorios">O nome, os apelidos e o correo son obrigatorios</string>
+    <string name="erro_perfil_actual_baleiro">Para cambiar o contrasinal, escribe o actual</string>
+    <string name="erro_perfil_curto">O contrasinal novo debe ter polo menos 8 caracteres</string>
+    <string name="erro_perfil_non_coinciden">Os contrasinais novos non coinciden</string>
+    <string name="erro_perfil_correo">Xa existe unha conta con ese correo</string>
+    <string name="erro_perfil_datos">Revisa os datos: o contrasinal actual non é correcto ou o teléfono non ten un formato válido</string>
+    <string name="perfil_diario">Diario de lectura</string>
+    <string name="perfil_desexos">Lista de desexos</string>
+    <string name="perfil_editar">Editar perfil</string>
+    <string name="perfil_eliminar_conta">Eliminar conta</string>
+    <string name="perfil_eliminar_titulo">Eliminar a túa conta</string>
+    <string name="perfil_eliminar_pregunta">Queres eliminar a túa conta de Hojas de Lórien?</string>
+    <string name="perfil_eliminar_aviso">Borraranse os teus datos persoais e cancelaranse as túas inscricións futuras. Esta acción non se pode desfacer.</string>
+    <string name="erro_eliminar_conta">Non se puido eliminar a conta</string>
+    <string name="editar_nome">Nome</string>
+    <string name="editar_apelidos">Apelidos</string>
+    <string name="editar_correo">Correo electrónico</string>
+    <string name="editar_telefono">Teléfono (opcional)</string>
+    <string name="editar_cambiar_contrasinal">Cambiar contrasinal</string>
+    <string name="editar_contrasinal_axuda">Déixao en branco se non a queres cambiar.</string>
+    <string name="editar_contrasinal_actual">Contrasinal actual</string>
+    <string name="editar_contrasinal_nova">Nova contrasinal</string>
+    <string name="editar_contrasinal_repetir">Repite a nova contrasinal</string>
+    <string name="editar_gardar">Gardar cambios</string>
+    <string name="perfil_escritorio_etiqueta">A TÚA CONTA</string>
+    <string name="perfil_escritorio_subtitulo">Xestiona os teus datos de acceso.</string>
+    <string name="perfil_rol_librera">ADMINISTRADORA</string>
+    <string name="perfil_rol_lectora">LECTOR/A</string>
+    <string name="editar_repetir_curto">Repetir contrasinal</string>
+    <string name="perfil_gardado">Cambios gardados</string>
+
+    <!-- Categorías: lista (escritorio) -->
+    <string name="categorias_etiqueta">Organización</string>
+    <string name="categorias_subtitulo">Ordena clubs de lectura e obradoiros.</string>
+    <string name="categorias_activas">Categorías activas</string>
+    <string name="categorias_activas_texto">As categorías aparecen como filtros na aplicación.</string>
+    <string name="categorias_nova">Nova categoría</string>
+    <string name="categorias_col_nome">Nome</string>
+    <string name="categorias_col_tipo">Tipo</string>
+    <string name="crear_evento_categoria_exemplo">Escolle unha categoría</string>
+    <string name="erro_cargar_categorias">Non se puideron cargar as categorías. Comproba a conexión e téntao de novo.</string>
+
+    <!-- Categorías: crear (escritorio) -->
+    <string name="crear_categoria_titulo">Crear categoría</string>
+    <string name="crear_categoria_subtitulo">Define o nome e o tipo da categoría.</string>
+    <string name="crear_categoria_nova">Nova categoría</string>
+    <string name="crear_categoria_tipo">Tipo</string>
+    <string name="crear_categoria_imaxe">Imaxe do obradoiro</string>
+    <string name="crear_categoria_imaxe_texto">Escolle unha fotografía da galería. Os clubs de lectura usan a portada do libro.</string>
+    <string name="crear_categoria_axuda_titulo">Como se utiliza?</string>
+    <string name="crear_categoria_axuda_1">O tipo determina en que fila de filtros aparecerá a categoría na aplicación.</string>
+    <string name="crear_categoria_axuda_2">Poderás editala máis adiante. Só se poderá eliminar se non ten eventos asociados.</string>
+    <string name="erro_categoria_nome">Escribe o nome da categoría.</string>
+    <string name="erro_categoria_imaxe">Escolle unha imaxe para o obradoiro.</string>
+    <string name="erro_categoria_existe">Xa hai unha categoría con ese nome.</string>
+    <string name="erro_categoria_conflito_editar">Non se puido gardar: xa hai outra categoría con ese nome, ou a categoría ten eventos e non se pode cambiar o tipo.</string>
+    <string name="categoria_editar_titulo">Editar categoría</string>
+    <string name="categoria_editar_subtitulo">Cambia o nome, o tipo ou a imaxe da categoría.</string>
+    <string name="categoria_gardar">Gardar cambios</string>
+    <string name="categorias_col_accions">Accións</string>
+    <string name="categoria_eliminar_titulo">Eliminar categoría</string>
+    <string name="categoria_eliminar_pregunta">Queres eliminar «%1$s»?</string>
+    <string name="erro_categoria_con_eventos">Non se pode eliminar: hai eventos desta categoría.</string>
+    <string name="erro_eliminar_categoria">Non se puido eliminar a categoría</string>
+    <string name="categorias_col_eventos">Eventos</string>
+    <string name="categoria_non_eliminar">Non se pode eliminar: a categoría ten eventos</string>
+
+    <!-- Buscador de libros (común) -->
+    <string name="busca_placeholder">ISBN, título ou autoría</string>
+    <string name="busca_resultado">%1$d RESULTADO</string>
+    <string name="busca_resultados">%1$d RESULTADOS</string>
+    <string name="busca_sen_resultados_titulo">Non atopamos ningún libro</string>
+    <string name="busca_sen_resultados_texto">Proba co ISBN ou con outras palabras do título ou da autoría.</string>
+    <string name="erro_buscar_libros">Non se puido buscar. Comproba a conexión ou proba de novo máis tarde.</string>
+    <!-- Engadir á lista -->
+    <string name="desexos_engadir_titulo">Engadir á lista</string>
+    <string name="desexos_boton_engadir">Engadir</string>
+    <string name="desexos_na_lista">Na lista</string>
+    <string name="desexos_engadido">«%1$s» engadido á lista de desexos</string>
+
+    <!-- Desexos e diario -->
+    <string name="desexos_engadir">Engadir libro</string>
+    <string name="desexos_baleira_titulo">A túa lista está baleira</string>
+    <string name="desexos_baleira_texto">Garda aquí os libros que che gustaría ler ou mercar na librería.</string>
+    <string name="desexos_eliminado">Eliminaches «%1$s»</string>
+    <string name="desexos_desfacer">Desfacer</string>
+    <string name="erro_cargar_desexos">Non se puido cargar a lista de desexos</string>
+    <string name="erro_eliminar_desexo">Non se puido eliminar o libro</string>
+    <string name="diario_engadir">Engadir lectura</string>
+    <string name="diario_baleiro_titulo">O teu diario está baleiro</string>
+    <string name="diario_baleiro_texto">Engade os libros que les para lembrar cando os remataches e o que che deixaron.</string>
+    <string name="diario_eliminar_titulo">Eliminar esta lectura do diario?</string>
+    <string name="diario_eliminar_aviso">As notas non se poderán recuperar.</string>
+    <string name="diario_buscar_titulo">Buscar libro</string>
+    <string name="erro_cargar_diario">Non se puido cargar o diario</string>
+    <string name="erro_eliminar_lectura">Non se puido eliminar a lectura</string>
+    <string name="lectura_editar_titulo">Editar lectura</string>
+    <string name="lectura_data">Data de lectura</string>
+    <string name="lectura_data_exemplo">dd/mm/aaaa</string>
+    <string name="lectura_notas">Notas</string>
+    <string name="lectura_notas_exemplo">Que che deixou esta lectura?</string>
+    <string name="lectura_gardar">Gardar no diario</string>
+    <string name="lectura_eliminar">Eliminar do diario</string>
+    <string name="erro_lectura_data">Escribe a data co formato dd/mm/aaaa.</string>
+    <string name="erro_lectura_futura">A data de lectura non pode ser futura.</string>
+    <string name="erro_gardar_lectura">Non se puido gardar a lectura. Téntao de novo.</string>
+
+    <!-- Galería de obradoiros -->
+    <string name="galeria_crochet">Crochet</string>
+    <string name="galeria_cabazas_tea">Cabazas de tea</string>
+    <string name="galeria_libretas">Libretas</string>
+    <string name="galeria_tecedeiras">Tecedeiras</string>
+    <string name="galeria_bordado">Bordado</string>
+    <string name="galeria_encadernacion">Encadernación</string>
+    <string name="galeria_punto">Punto</string>
+    <string name="galeria_macrame">Macramé</string>
+    <string name="galeria_costura">Costura</string>
+    <string name="galeria_caligrafia">Caligrafía</string>
+
+    <!-- Común -->
+    <string name="cancelar">Cancelar</string>
+
+    <!-- Crear evento (escritorio) -->
+    <string name="crear_evento_etiqueta">Programación</string>
+    <string name="crear_evento_titulo">Crear evento</string>
+    <string name="crear_evento_subtitulo">Novo club de lectura ou obradoiro.</string>
+    <string name="crear_evento_novo">Novo evento</string>
+    <string name="crear_evento_info">Información xeral</string>
+    <string name="crear_evento_categoria">Categoría</string>
+    <string name="crear_evento_campo_titulo">Título</string>
+    <string name="crear_evento_campo_titulo_exemplo">Nome do evento</string>
+    <string name="crear_evento_descricion">Descrición</string>
+    <string name="crear_evento_descricion_exemplo">Describe o encontro, os contidos e todo o que deban saber as persoas asistentes.</string>
+    <string name="crear_evento_libro_etiqueta">ISBN, título ou autoría</string>
+    <string name="crear_evento_libro_buscar">Buscar no catálogo…</string>
+    <string name="crear_evento_libro_seleccionado">Libro seleccionado</string>
+    <string name="crear_evento_libro_sen_resultados">Non se atopou ningún libro.</string>
+    <string name="crear_evento_libro_quitar">Quitar o libro</string>
+    <string name="crear_evento_formato">Formato e data</string>
+    <string name="crear_evento_modalidade">Modalidade</string>
+    <string name="crear_evento_inicio">Data e hora de inicio</string>
+    <string name="crear_evento_fin">Data e hora de fin</string>
+    <string name="crear_evento_data_exemplo">2027-03-15 18:30</string>
+    <string name="crear_evento_aforo">Aforo</string>
+    <string name="crear_evento_prezo">Prezo (€)</string>
+    <string name="crear_evento_ligazon">Ligazón á plataforma</string>
+    <string name="crear_evento_ligazon_exemplo">https://meet.google.com/…</string>
+    <string name="crear_evento_libro">Libro do club</string>
+    <string name="crear_evento_gardar">Gardar</string>
+    <string name="crear_evento_axuda_titulo">Antes de gardar</string>
+    <string name="crear_evento_axuda_texto">Revisa as datas e o aforo. As persoas inscritas verán a información tal e como aparece aquí. O pagamento rexístrase sempre de forma presencial na librería.</string>
+    <string name="erro_cargar_opcions">Non se puideron cargar as categorías e os libros. Comproba a conexión e téntao de novo.</string>
+    <string name="erro_evento_categoria">Escolle unha categoría.</string>
+    <string name="erro_evento_titulo">Escribe o título do evento.</string>
+    <string name="erro_evento_data">Escribe as datas co formato AAAA-MM-DD HH:MM (por exemplo, 2027-03-15 18:30).</string>
+    <string name="erro_evento_fin">A data de fin ten que ser posterior á de inicio.</string>
+    <string name="erro_evento_libro">Escolle o libro do club.</string>
+    <string name="erro_evento_aforo">O aforo ten que ser un número maior que 0.</string>
+    <string name="erro_evento_prezo">O prezo ten que ser un número (0 se é gratuíto).</string>
+    <string name="erro_evento_ligazon">Escribe a ligazón do evento en liña.</string>
+    <string name="erro_evento_servidor">Revisa os datos: a data de inicio ten que ser futura e todos os campos ter un formato válido.</string>
+    <string name="erro_evento_conflito">Non se pode gardar: o evento xa rematou, está cancelado ou ten persoas inscritas para pasalo a en liña.</string>
+
+    <!-- Inscripcion -->
+    <string name="erro_inscribirse">Non se puido completar a inscrición. Téntao de novo.</string>
+    <string name="erro_cancelar_inscricion">Non se puido cancelar a inscrición. Téntao de novo.</string>
+    <string name="detalle_inscribirse">Inscribirse</string>
+    <string name="detalle_entrar_lista_espera">Entrar na lista de espera</string>
+    <string name="detalle_inscricion_confirmada">Inscrición confirmada</string>
+    <string name="detalle_en_lista_espera">En lista de espera (posición %1$d)</string>
+    <string name="detalle_sair_lista_espera">Saír da lista de espera</string>
+    <string name="detalle_cancelar_inscricion">Cancelar inscrición</string>
+    <string name="detalle_estado_pagamento">Estado do pagamento</string>
+    <string name="detalle_pendente">Pendente</string>
+    <string name="detalle_pagado">Pagado</string>
+    <string name="detalle_evento_cancelado">Evento cancelado pola librería</string>
+
+    <!-- Disponibilidad (listas espera) -->
+    <string name="detalle_disponibilidade">Dispoñibilidade</string>
+    <string name="detalle_praza_libre">1 praza libre</string>
+    <string name="detalle_prazas_libres">%1$d prazas libres</string>
+    <string name="detalle_completo">Completo</string>
+
+    <!-- Textos acciones detalle eventos -->
+    <string name="detalle_dialogo_cancelar_titulo">Cancelar a inscrición?</string>
+    <string name="detalle_dialogo_cancelar_texto">Deixarás libre a túa praza e pasará á primeira persoa da lista de espera.</string>
+    <string name="detalle_dialogo_sair_titulo">Saír da lista de espera?</string>
+    <string name="detalle_dialogo_sair_texto">Perderás a túa posición na lista.</string>
+
+    <!-- Snackbar avisos en detalle evento -->
+    <string name="detalle_aviso_inscrito">Xa tes a túa praza. Vémonos alí!</string>
+    <string name="detalle_aviso_espera">Estás na lista de espera (posición %1$d).</string>
+    <string name="detalle_aviso_cancelado">A túa inscrición foi cancelada.</string>
+
+    <!-- Añadir calendario -->
+    <string name="detalle_engadir_calendario">Engadir ao calendario</string>
+
+    <!-- As miñas reservas -->
+    <string name="erro_cargar_reservas">Non se puideron cargar as túas reservas. Comproba a conexión e téntao de novo.</string>
+    <string name="reservas_proximas">Próximas</string>
+    <string name="reservas_historial">Historial</string>
+    <string name="reservas_invitado_texto">Inicia sesión para ver as túas reservas.</string>
+    <string name="reservas_baleiro_proximas">Aínda non tes reservas. Descubre os próximos encontros en Eventos.</string>
+    <string name="reservas_baleiro_historial">Aquí aparecerán os eventos nos que tiveches praza.</string>
+    <string name="reservas_confirmada">Confirmada</string>
+    <string name="reservas_cancelada">Cancelada</string>
+    <string name="reservas_asistiches">Asistiches</string>
+    <string name="reservas_non_asistiches">Non asistiches</string>
+
+    <!-- Xestion eventos escritorio -->
+    <string name="xestion_mostrar">Mostrar</string>
+    <string name="xestion_por_paxina">por páxina</string>
+    <string name="xestion_rango">%1$d–%2$d de %3$d eventos</string>
+    <string name="xestion_anterior">Páxina anterior</string>
+    <string name="xestion_seguinte">Páxina seguinte</string>
+    <string name="erro_cargar_xestion">Non se puideron cargar os eventos. Comproba a conexión e téntao de novo.</string>
+    <string name="erro_xestion_accion">Non se puido completar a acción. Téntao de novo.</string>
+    <string name="xestion_subtitulo">Xestiona a axenda, as inscricións e a participación.</string>
+    <string name="xestion_filtro_todos">Todos</string>
+    <string name="xestion_filtro_activos">Activos</string>
+    <string name="xestion_filtro_rematados">Rematados</string>
+    <string name="xestion_filtro_cancelados">Cancelados</string>
+    <string name="xestion_col_data">Data</string>
+    <string name="xestion_col_evento">Evento</string>
+    <string name="xestion_col_categoria">Categoría</string>
+    <string name="xestion_col_modalidade">Modalidade</string>
+    <string name="xestion_col_inscricions">Inscricións</string>
+    <string name="xestion_col_estado">Estado</string>
+    <string name="xestion_col_accions">Accións</string>
+    <string name="xestion_estado_activo">Activo</string>
+    <string name="xestion_estado_rematado">Rematado</string>
+    <string name="xestion_estado_cancelado">Cancelado</string>
+    <string name="xestion_accion_editar">Editar evento</string>
+    <string name="xestion_accion_inscritos">Ver inscricións</string>
+    <string name="xestion_accion_valoracions">Ver valoracións</string>
+    <string name="xestion_accion_cancelar">Cancelar evento</string>
+    <string name="xestion_accion_eliminar">Eliminar evento</string>
+    <string name="xestion_total">%1$d eventos en total</string>
+    <string name="xestion_cancelar_titulo">Cancelar evento</string>
+    <string name="xestion_cancelar_pregunta">Queres cancelar «%1$s»?</string>
+    <string name="xestion_cancelar_aviso">As persoas inscritas verán o evento como cancelado.</string>
+    <string name="xestion_eliminar_titulo">Eliminar evento</string>
+    <string name="xestion_eliminar_pregunta">Queres eliminar «%1$s»?</string>
+    <string name="xestion_eliminar_aviso">Esta acción non se pode desfacer.</string>
+    <string name="xestion_eliminar_confirmar">Eliminar</string>
+    <string name="erro_cargar_inscritos">Non se puideron cargar as inscricións. Comproba a conexión e téntao de novo.</string>
+    <string name="erro_gardar_asistencia">Non se puido gardar o cambio. Téntao de novo.</string>
+    <string name="inscritos_etiqueta">Inscricións</string>
+    <string name="inscritos_volver">Volver aos eventos</string>
+    <string name="inscritos_confirmadas">Confirmadas</string>
+    <string name="inscritos_en_espera">En lista de espera</string>
+    <string name="inscritos_aforo">Aforo total</string>
+    <string name="inscritos_col_persoa">Persoa</string>
+    <string name="inscritos_col_contacto">Contacto</string>
+    <string name="inscritos_col_asistencia">Asistencia</string>
+    <string name="inscritos_col_pagamento">Pagamento</string>
+    <string name="inscritos_col_inscricion">Inscrición</string>
+    <string name="inscritos_persoa_eliminada">Persoa eliminada</string>
+    <string name="inscritos_lista_espera">Lista de espera</string>
+    <string name="inscritos_orden_espera">Ordenada por data de inscrición</string>
+    <string name="inscritos_sen_confirmadas">Aínda non hai persoas confirmadas.</string>
+    <string name="inscritos_sen_espera">Non hai ninguén na lista de espera.</string>
+    <string name="inscritos_asistiu">Asistiu</string>
+    <string name="editar_aviso_aforo_texto_unha">1 persoa con praza pasará á lista de espera.</string>
+    <string name="editar_aviso_aforo_texto_varias">%1$d persoas con praza pasarán á lista de espera.</string>
+    <string name="editar_aviso_aforo_lembrar">Lembra avisar ás persoas afectadas.</string>
+    <string name="editar_aviso_aforo_titulo">Baixar o aforo?</string>
+
+    <!-- Valoraciones-->
+    <string name="detalle_valorar">Valorar</string>
+    <string name="detalle_a_tua_valoracion">A túa valoración</string>
+    <string name="detalle_o_teu_comentario">O teu comentario</string>
+    <string name="valorar_titulo">Valorar evento</string>
+    <string name="valorar_pregunta">Como foi a túa experiencia?</string>
+    <string name="valorar_comentario">Comentario (opcional)</string>
+    <string name="valorar_comentario_exemplo">Conta á libreira o que che pareceu…</string>
+    <string name="valorar_aviso">O comentario só o verá a librería</string>
+    <string name="valorar_enviar">Enviar valoración</string>
+    <string name="erro_valorar_estrelas">Escolle de 1 a 5 estrelas.</string>
+    <string name="erro_valorar">Non se puido enviar a valoración. Téntao de novo.</string>
+    <string name="erro_cargar_valoracions">Non se puideron cargar as valoracións.</string>
+    <string name="valoracions_titulo">Valoracións</string>
+    <string name="valoracions_comentarios">Comentarios</string>
+    <string name="valoracions_total_unha">1 valoración</string>
+    <string name="valoracions_total">%1$d valoracións</string>
+    <string name="valoracions_sen">Aínda non hai valoracións deste evento.</string>
+
+    <!-- Idiomas -->
+    <string name="idioma_gl">galego</string>
+    <string name="idioma_es">castelán</string>
+    <string name="idioma_en">inglés</string>
+    <string name="idioma_fr">francés</string>
+    <string name="idioma_pt">portugués</string>
+    <string name="idioma_it">italiano</string>
+
+    <!-- GLobal -->
+    <string name="global_confirmar">Confirmar</string>
+    <string name="global_volver">Volver</string>
+
+    <!-- Google -->
+    <string name="erro_buscar_libro">Non se puido buscar o libro. Téntao de novo.</string>
+    <string name="erro_gardar_libro">Non se puido gardar o libro. Téntao de novo.</string>
+
+    <!--Novedades-->
+    <string name="erro_cargar_novidades">Non se puideron cargar as novidades</string>
+    <string name="erro_cargar_novidade">Non se puido cargar a novidade</string>
+    <string name="novidades_etiqueta">DENDE A LIBRERÍA</string>
+    <string name="novidades_titulo">Novidades</string>
+    <string name="novidades_subtitulo">Libros, conversas e todo o que medra arredor de Hojas de Lórien.</string>
+    <string name="novidades_ler_mais">Ler máis ›</string>
+    <string name="novidades_baleiro">Aínda non hai novidades.</string>
+    <string name="novidade_titulo">Novidade</string>
+    <string name="novidade_ver_youtube">Ver en YouTube</string>
+    <string name="novidade_ver_instagram">Ver en Instagram</string>
+    <string name="novidade_abrir_ligazon">Abrir a ligazón</string>
+    <string name="erro_novidade_titulo">O título é obrigatorio</string>
+    <string name="erro_gardar_novidade">Non se puido gardar a novidade</string>
+    <string name="erro_eliminar_novidade">Non se puido eliminar a novidade</string>
+    <string name="xestion_novidades_etiqueta">COMUNICACIÓN</string>
+    <string name="xestion_novidades_subtitulo">Publica novas para a comunidade da librería.</string>
+    <string name="xestion_novidades_publicadas">Publicadas</string>
+    <string name="xestion_novidades_total_unha">1 publicación</string>
+    <string name="xestion_novidades_total">%1$d publicacións</string>
+    <string name="xestion_novidade_nova">Nova publicación</string>
+    <string name="xestion_novidade_nova_sub">Comparte unha novidade coa comunidade.</string>
+    <string name="xestion_novidade_editar">Editar publicación</string>
+    <string name="xestion_novidade_editar_sub">Modifica o título, o texto ou a ligazón.</string>
+    <string name="xestion_novidade_campo_titulo">Título</string>
+    <string name="xestion_novidade_campo_titulo_exemplo">Título da publicación</string>
+    <string name="xestion_novidade_campo_texto">Texto</string>
+    <string name="xestion_novidade_campo_texto_exemplo">Escribe a novidade…</string>
+    <string name="xestion_novidade_campo_ligazon">Ligazón (opcional)</string>
+    <string name="xestion_novidade_publicar">Publicar novidade</string>
+    <string name="xestion_novidade_gardar">Gardar cambios</string>
+    <string name="xestion_novidade_cancelar_edicion">Cancelar edición</string>
+    <string name="xestion_novidade_eliminar_titulo">Eliminar novidade</string>
+    <string name="xestion_novidade_eliminar_pregunta">Queres eliminar «%1$s»?</string>
+    <string name="novidades_ver_mais">Ver máis</string>
+
+    <!-- Estadisticas -->
+    <string name="erro_cargar_estatisticas">Non se puideron cargar as estatísticas</string>
+    <string name="estatisticas_etiqueta">RESUMO</string>
+    <string name="estatisticas_subtitulo">Unha ollada clara á actividade de Hojas de Lórien.</string>
+    <string name="estatisticas_populares">Libros máis populares</string>
+    <string name="estatisticas_populares_sub">Por número de inscricións</string>
+    <string name="estatisticas_valorados">Libros mellor valorados</string>
+    <string name="estatisticas_valorados_sub">Media das valoracións</string>
+    <string name="estatisticas_asistencia">Asistencia e faltas</string>
+    <string name="estatisticas_asistencia_sub">Últimos seis meses</string>
+    <string name="estatisticas_asistencias">Asistencia</string>
+    <string name="estatisticas_faltas">Faltas</string>
+    <string name="estatisticas_fieis">Socias e socios máis fieis</string>
+    <string name="estatisticas_fieis_sub">Por eventos asistidos</string>
+    <string name="estatisticas_eventos">%1$d eventos</string>
+    <string name="estatisticas_ocupacion">Ocupación media dos eventos</string>
+    <string name="estatisticas_ocupacion_sub">Persoas confirmadas respecto ás prazas</string>
+    <string name="estatisticas_ocupacion_palabra">ocupación</string>
+    <string name="estatisticas_de_cada_dez">%1$d de cada 10 prazas</string>
+    <string name="estatisticas_sen_datos">Aínda non hai datos suficientes.</string>
+    <string name="estatisticas_pe">Calculado sobre eventos presenciais rematados</string>
+    <string name="estatisticas_evento_un">1 evento</string>
+
+    <!-- Sobre la libreria -->
+    <string name="sobre_titulo">Sobre a librería</string>
+    <string name="sobre_dende">DENDE 2023</string>
+    <string name="sobre_lema">Libros para medrar en comunidade</string>
+    <string name="sobre_descricion">Hojas de Lórien é unha librería independente e de segunda man en Vilagarcía de Arousa. Un lugar de encontro arredor dos libros, os oficios e a cultura galega.</string>
+    <string name="sobre_onde">Onde estamos</string>
+    <string name="sobre_enderezo">Rúa Edelmiro Trillo 12 - Vilagarcía de Arousa</string>
+    <string name="sobre_horario">Horario</string>
+    <string name="sobre_horario_semana">Luns a venres: 10:00–14:00 e 16:30–20:30</string>
+    <string name="sobre_horario_sabado">Sábados: 10:30–14:00</string>
+    <string name="sobre_contacto">Contacto</string>
+    <string name="sobre_telefono">986-986-986</string>
+    <string name="sobre_correo">ola@lorien.gal</string>
+
+    <string name="legal_aviso_titulo">Aviso legal</string>
+    <string name="legal_aviso_texto">Titular: Maruxa Lema\nNIF: 32548211G\nEnderezo: Rúa Edelmiro Trillo 12, Vilagarcía de Arousa (Pontevedra)\nCorreo: ola@lorien.gal\n\nEsta aplicación permite consultar a programación de clubs de lectura e obradoiros da librería Hojas de Lórien, inscribirse neles e seguir as novidades da librería.\n\nOs contidos da aplicación (textos, imaxes e logotipo) pertencen á librería ou úsanse coa licenza indicada. As fotografías dos obradoiros proceden de Unsplash (Unsplash License). Os datos dos libros proceden de Google Books.\n\nA librería non se fai responsable do contido das ligazóns externas (YouTube, Instagram ou plataformas dos eventos en liña). \n\nTitular, NIF e correo son datos de exemplo para este proxecto académico.</string>
+
+    <string name="legal_privacidade_titulo">Política de privacidade</string>
+    <string name="legal_privacidade_texto">Responsable: a librería Hojas de Lórien (datos no aviso legal).\n\nQue datos tratamos: nome, apelidos, correo electrónico, teléfono (opcional), contrasinal (cifrado), as túas inscricións, asistencia e estado do pagamento, as túas valoracións, e o teu diario de lectura e lista de desexos.\n\nPara que: xestionar a túa conta e as túas prazas nos eventos, avisarte se un evento cambia ou se cancela, recuperar o teu contrasinal e elaborar estatísticas internas da librería.\n\nBase legal: o teu consentimento ao rexistrarte e a prestación do servizo que solicitas.\n\nIdade mínima: 14 anos.\n\nCanto tempo: mentres manteñas a conta. Se a eliminas, bórranse os teus datos persoais; as inscricións pasadas consérvanse de forma anónima para as estatísticas.\n\nOs teus dereitos: podes acceder e rectificar os teus datos desde o teu perfil e eliminalos borrando a conta. Para exercer o resto de dereitos (oposición, limitación e portabilidade), escribe a ola@lorien.gal. Tamén podes reclamar ante a Axencia Española de Protección de Datos (www.aepd.es).\n\nProvedores: os datos gárdanse en servidores da Unión Europea (Render e Supabase).</string>
+
+    <string name="legal_cookies_titulo">Política de cookies</string>
+    <string name="legal_cookies_texto">Esta aplicación non usa cookies nin ningunha tecnoloxía de seguimento ou publicidade.\n\nSó garda no teu dispositivo a información necesaria para manter a sesión iniciada. Bórrase ao pechar a sesión.</string>
+
+    <!-- Meses abreviados -->
+    <string-array name="meses_cortos">
+        <item>XAN</item>
+        <item>FEB</item>
+        <item>MAR</item>
+        <item>ABR</item>
+        <item>MAI</item>
+        <item>XUÑ</item>
+        <item>XUL</item>
+        <item>AGO</item>
+        <item>SET</item>
+        <item>OUT</item>
+        <item>NOV</item>
+        <item>DEC</item>
+    </string-array>
+
+    <!-- Meses completos, para las cabeceras de la lista -->
+    <string-array name="meses_largos">
+        <item>Xaneiro</item>
+        <item>Febreiro</item>
+        <item>Marzo</item>
+        <item>Abril</item>
+        <item>Maio</item>
+        <item>Xuño</item>
+        <item>Xullo</item>
+        <item>Agosto</item>
+        <item>Setembro</item>
+        <item>Outubro</item>
+        <item>Novembro</item>
+        <item>Decembro</item>
+    </string-array>
+
+    <!-- Días da semana -->
+    <string-array name="dias_semana">
+        <item>Luns</item>
+        <item>Martes</item>
+        <item>Mércores</item>
+        <item>Xoves</item>
+        <item>Venres</item>
+        <item>Sábado</item>
+        <item>Domingo</item>
+    </string-array>
+
+    <!-- Redes sociais da librería -->
+    <string name="sobre_url_instagram" translatable="false">https://www.instagram.com/libreriahojasdelorien/</string>
+    <string name="sobre_url_youtube" translatable="false">https://www.youtube.com/</string>
+
+    <!-- Recuperar contrasinal -->
+    <string name="recuperar_etiqueta">A TÚA LIBRERÍA</string>
+    <string name="recuperar_titulo_correo">Recupera o acceso</string>
+    <string name="recuperar_texto_correo">Escribe o correo asociado á túa conta.</string>
+    <string name="recuperar_enviar">Enviar código</string>
+    <string name="recuperar_titulo_codigo">Introduce o código</string>
+    <string name="recuperar_texto_codigo">Se o correo está rexistrado, recibirás un código de 6 díxitos.</string>
+    <string name="recuperar_caduca">O código caduca en 15 minutos</string>
+    <string name="recuperar_verificar">Verificar</string>
+    <string name="recuperar_reenviar">Reenviar código</string>
+    <string name="recuperar_reenviado">Enviamos un novo código</string>
+    <string name="recuperar_titulo_contrasinal">Crea un novo contrasinal</string>
+    <string name="recuperar_cambiar">Cambiar contrasinal</string>
+    <string name="recuperar_feito">Contrasinal cambiado. Xa podes iniciar sesión.</string>
+    <string name="login_esqueciches">Esqueciches o contrasinal?</string>
+    <string name="erro_recuperar_correo">Escribe un correo válido.</string>
+    <string name="erro_recuperar_seis">O código ten 6 díxitos.</string>
+    <string name="erro_recuperar_codigo">O código non é correcto. Quédanche %1$d intentos.</string>
+    <string name="erro_recuperar_codigo_un">O código non é correcto. Quédache 1 intento.</string>
+    <string name="erro_recuperar_sen_intentos">O código xa non é válido. Pide un novo código.</string>
+    <string name="recuperar_novo">Novo contrasinal</string>
+
+    <!-- Pantalla de arranque -->
+    <string name="arranque_frase_titulo">Frase do día</string>
+
+    <string-array name="arranque_frases">
+        <item>«Non hai fragata coma un libro para levarnos a terras afastadas.»</item>
+        <item>«O que le moito e anda moito, ve moito e sabe moito.»</item>
+        <item>«Eu non viaxo para ir a ningures, senón por ir. Viaxo polo pracer de viaxar.»</item>
+        <item>«Somos da mesma materia da que están feitos os soños.»</item>
+        <item>«Era o mellor dos tempos, era o peor dos tempos.»</item>
+        <item>«Chamádeme Ismael.»</item>
+        <item>«Cada vez máis curioso!»</item>
+        <item>«E de que serve un libro sen debuxos nin conversas?»</item>
+        <item>«Do pouco durmir e do moito ler secóuselle o miolo.»</item>
+        <item>«Palabras, palabras, palabras.»</item>
+    </string-array>
+
+    <string-array name="arranque_autores">
+        <item>— Emily Dickinson, Poemas</item>
+        <item>— Miguel de Cervantes, Don Quixote</item>
+        <item>— R. L. Stevenson, Viaxes cun burro polas Cévennes</item>
+        <item>— William Shakespeare, A tempestade</item>
+        <item>— Charles Dickens, Historia de dúas cidades</item>
+        <item>— Herman Melville, Moby Dick</item>
+        <item>— Lewis Carroll, Alicia no país das marabillas</item>
+        <item>— Lewis Carroll, Alicia no país das marabillas</item>
+        <item>— Miguel de Cervantes, Don Quixote</item>
+        <item>— William Shakespeare, Hamlet</item>
+    </string-array>
+</resources>
