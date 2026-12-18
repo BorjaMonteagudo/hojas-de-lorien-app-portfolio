@@ -117,3 +117,9 @@ I used AI as a support tool during the project: to learn new concepts (Kotlin Mu
 I'm Borja Monteagudo, a DAM student focused on backend development with Java and Spring Boot.
 
 [LinkedIn](https://www.linkedin.com/in/borjamonteagudo-fern%C3%A1ndez)
+
+## License
+
+© 2026 Borja Monteagudo. All rights reserved.
+The source code is published for portfolio and review purposes only.
+The Hojas de Lórien name, logo and photos belong to the bookshop and are used with its permission.
