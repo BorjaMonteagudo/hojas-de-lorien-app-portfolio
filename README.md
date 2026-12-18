@@ -136,7 +136,7 @@ I used AI as a support tool during the project: to learn new concepts (Kotlin Mu
 
 I'm Borja Monteagudo, a DAM student focused on backend development with Java and Spring Boot.
 
-[LinkedIn](https://www.linkedin.com/in/borjamonteagudo-fern%C3%A1ndez)
+[LinkedIn](https://www.linkedin.com/in/borja-monteagudo-fern%C3%A1ndez) 
 
 ## License
 
